@@ -84,67 +84,10 @@
         </div>
     </section>
 
-    <!-- Blog Section -->
-    <section class="blog py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Our Blog</h2>
-            <div class="row">
-                @foreach([
-                    [
-                        'title' => '5 Tips for Choosing the Perfect Sofa',
-                        'excerpt' => 'Discover how to select a sofa that complements your style and space.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Sofa+Tips',
-                        'link' => '#'
-                    ],
-                    [
-                        'title' => 'Why Oak Furniture Never Goes Out of Style',
-                        'excerpt' => 'Explore the timeless appeal of oak furniture for your home.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Oak+Furniture',
-                        'link' => '#'
-                    ],
-                    [
-                        'title' => 'Creating a Cozy Bedroom Retreat',
-                        'excerpt' => 'Tips for transforming your bedroom into a relaxing haven.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Cozy+Bedroom',
-                        'link' => '#'
-                    ],
-                    [
-                        'title' => 'How to Mix Modern and Vintage Styles',
-                        'excerpt' => 'Learn to blend contemporary and classic furniture for a unique look.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Modern+Vintage',
-                        'link' => '#'
-                    ],
-                    [
-                        'title' => 'Sustainable Furniture Choices for 2025',
-                        'excerpt' => 'Eco-friendly furniture trends to watch this year.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Sustainable+Furniture',
-                        'link' => '#'
-                    ],
-                    [
-                        'title' => 'Maximizing Small Spaces with Smart Furniture',
-                        'excerpt' => 'Clever furniture solutions for compact living areas.',
-                        'image' => 'https://via.placeholder.com/300x200?text=Small+Spaces',
-                        'link' => '#'
-                    ]
-                ] as $post)
-                    <div class="col-md-4 col-sm-6 mb-4">
-                        <div class="card">
-                            <img src="{{ $post['image'] }}" class="card-img-top" alt="{{ $post['title'] }}">
-                            <div class="card-body">
-                                <h5 class="card-title">{{ $post['title'] }}</h5>
-                                <p class="card-text">{{ $post['excerpt'] }}</p>
-                                <a href="{{ $post['link'] }}" class="btn btn-outline-primary">Read More</a>
-                            </div>
-                        </div>
-                    </div>
-                @endforeach
-            </div>
-            <div class="text-center mt-4">
-                <a href="#" class="btn btn-primary">View All Posts</a>
-            </div>
-        </div>
-    </section>
+    
 
+
+    
     <!-- About Section -->
     <section class="about py-5">
         <div class="container">

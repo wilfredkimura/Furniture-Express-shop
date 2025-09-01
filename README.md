@@ -9,8 +9,9 @@ Furniture Express is a web application that allows users to browse and purchase 
 -   Product details page with reviews and ratings
 -   Shopping cart and checkout process
 -   Order management and tracking
--   Admin panel for managing products, orders, and users
+-   Admin panel for managing products and blogs.
 -   Responsive design for mobile and tablet devices
+-   A blog page that shows various articles.
 
 ## Technical Requirements
 
@@ -20,6 +21,15 @@ Furniture Express is a web application that allows users to browse and purchase 
 -   Node.js 16.x or higher
 -   npm 7.x or higher
 -   Composer 2.x or higher
+-   fakerphp/faker ^1.23
+-   laravel/pint ^1.24
+-   laravel/sanctum ^4.2
+-   laravel/tinker ^2.10
+-   laravel/ui ^4.6 # VERY IMPORTANT
+-   mockery/mockery ^1.6
+-   nunomaduro/collision ^8.6
+-   pestphp/pest ^4.0
+-   pestphp/pest-plugin-laravel ^4.0
 
 ## Installation
 
@@ -29,8 +39,9 @@ Furniture Express is a web application that allows users to browse and purchase 
 4. Run `php artisan key:generate` to generate the application key
 5. Run `php artisan migrate` to run the database migrations
 6. Run `php artisan db:seed` to seed the database with sample data
-7. Run `npm run dev` to build the frontend assets
-8. Run `php artisan serve` to start the development server
+7. Run `php artisan storage:link` to create the storage symbolic link
+8. Run `npm run dev` to build the frontend assets
+9. Run `php artisan serve` to start the development server
 
 ## Configuration
 
