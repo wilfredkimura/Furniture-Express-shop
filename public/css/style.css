@@ -32,6 +32,60 @@ body {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23F5F5DC' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
 }
 
+/* Cart Count Badge */
+.badge {
+    background-color: #d2b48c; /* Tan */
+    color: #3c2f2f;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 50%;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+}
+
+/* Cart Add Button */
+.cart-add {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    line-height: 1;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-add i {
+    margin: 0;
+}
+
+/* Toast Notifications */
+.toast-container {
+    z-index: 1055; /* Ensure toasts appear above other elements */
+}
+
+.toast {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    opacity: 1; /* Ensure visibility */
+    min-width: 250px;
+}
+
+.toast-body.bg-success {
+    background-color: #d2b48c; /* Tan for success */
+    color: #3c2f2f;
+}
+
+.toast-body.bg-danger {
+    background-color: #a52a2a; /* Dark Red for error */
+    color: #f5f5dc;
+}
+
+.btn-close-white {
+    filter: invert(1); /* White close button for contrast */
+}
+
 /* Hero Section */
 .hero {
     background-color: #d2b48c; /* Tan */
@@ -76,6 +130,17 @@ body {
     color: #f5f5dc;
 }
 
+.btn-danger {
+    background-color: #a52a2a; /* Dark Red for contrast */
+    border-color: #a52a2a;
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+    background-color: #7b1f1f;
+    border-color: #7b1f1f;
+}
+
 /* Cards */
 .card {
     border: none;
@@ -114,8 +179,42 @@ body {
 /* Sections */
 .featured-products,
 .about,
-.newsletter {
+.newsletter,
+.blog {
     background-color: #faf7f2;
+    padding: 3rem 0; /* Reduced padding for busier layout */
+}
+
+/* Blog Section */
+.blog .card {
+    margin-bottom: 1.5rem;
+}
+
+.blog .card-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.blog .card-text {
+    font-size: 0.85rem;
+    color: #3c2f2f;
+    min-height: 60px; /* Ensure consistent excerpt height */
+}
+
+.blog .btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+/* Adjust spacing for busier layout */
+.featured-products .row,
+.blog .row {
+    margin-bottom: -1rem; /* Tighten spacing between cards */
+}
+
+.featured-products .col-md-4,
+.blog .col-md-4 {
+    padding-bottom: 1rem;
 }
 
 h2 {
@@ -141,6 +240,24 @@ h2 {
     box-shadow: 0 0 0 0.2rem rgba(139, 69, 19, 0.25);
 }
 
+/* Admin Tables */
+.table {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+    border-color: #d2b48c;
+}
+
+.table thead th {
+    background-color: #d2b48c;
+    color: #3c2f2f;
+}
+
+/* Alerts */
 .alert-success {
     background-color: #d2b48c;
     border-color: #8b4513;
@@ -155,7 +272,6 @@ h2 {
 
 /* Footer */
 .footer {
-    font-style: italic;
     background-color: #3c2f2f; /* Dark Brown */
     color: #f5f5dc;
     font-size: 0.9rem;
@@ -177,5 +293,38 @@ h2 {
 
     .nav-link {
         padding: 0.5rem 0;
+    }
+
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+
+    .badge {
+        font-size: 0.7rem;
+        padding: 0.2rem 0.5rem;
+    }
+
+    .cart-add {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .toast {
+        min-width: 200px;
+    }
+
+    .featured-products .col-sm-6,
+    .blog .col-sm-6 {
+        padding-bottom: 0.75rem;
+    }
+
+    .blog .card-title {
+        font-size: 1rem;
+    }
+
+    .blog .card-text {
+        font-size: 0.8rem;
+        min-height: 48px;
     }
 }

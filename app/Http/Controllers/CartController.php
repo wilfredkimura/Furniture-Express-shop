@@ -22,6 +22,14 @@ class CartController extends Controller
             'quantity' => ($cart[$product->id]['quantity'] ?? 0) + 1,
         ];
         session(['cart' => $cart]);
+
+        if ($request->ajax()) {
+            return response()->json([
+                'message' => 'Item added to cart.',
+                'count' => array_sum(array_column($cart, 'quantity'))
+            ], 200);
+        }
+
         return redirect()->route('cart.index')->with('success', 'Added to cart.');
     }
 
@@ -31,5 +39,12 @@ class CartController extends Controller
         unset($cart[$product->id]);
         session(['cart' => $cart]);
         return redirect()->route('cart.index')->with('success', 'Removed from cart.');
+    }
+
+    public function count()
+    {
+        $cart = session('cart', []);
+        $count = array_sum(array_column($cart, 'quantity'));
+        return response()->json(['count' => $count]);
     }
 }

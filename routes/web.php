@@ -30,3 +30,4 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->group(function () {
 });
 
 Route::post('/newsletter', [App\Http\Controllers\NewsletterController::class, 'store'])->name('newsletter.store');
+Route::get('/cart/count', [CartController::class, 'count'])->name('cart.count');

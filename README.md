@@ -36,6 +36,30 @@ Furniture Express is a web application that allows users to browse and purchase 
 
 The application uses environment variables to configure the database connection, mail server, and other settings. You can set these variables in the `.env` file or in your system's environment variables.
 
+1. Database config
+   In .env ensure:
+
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_PORT=3306
+    DB_DATABASE=shop
+    DB_USERNAME=root
+    DB_PASSWORD=
+
+## Troubleshooting
+
+1. Images Not Loading: Ensure php artisan storage:link was run and images exist in public/storage/images/.
+2. Admin Access Denied: Confirm the logged-in user has is_admin = 1 in the users table.
+3. Database Errors: Ensure database.sqlite exists and is writable, or switch to MySQL by updating .env and running php artisan migrate.
+4. Cart Error ("Error adding to cart"):
+   Ensure you’re logged in (cart actions require authentication).
+   Check the browser console for JavaScript errors.
+   Verify the CSRF token is present in app.blade.php
+
+(<meta name="csrf-token" content="{{ csrf_token() }}">).
+
+Confirm the /cart/add/{product} endpoint returns a JSON response for AJAX requests
+
 ## Security
 
 The application uses Laravel's built-in security features, including CSRF protection, password hashing, and secure session management.
@@ -55,4 +79,3 @@ The application uses the following open-source libraries:
 -   Laravel (https://laravel.com/)
 -   Bootstrap (https://getbootstrap.com/)
 -   Font Awesome (https://fontawesome.com/)
--   jQuery (https://jquery.com/)
