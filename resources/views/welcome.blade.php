@@ -97,7 +97,7 @@
                     <p>Furniture Express brings you handpicked, high-quality furniture designed to elevate your home. With a focus on craftsmanship and sustainability, we offer timeless pieces that blend style and comfort.</p>
                 </div>
                 <div class="col-md-6 text-center">
-                    <img src="https://via.placeholder.com/400x300?text=Craftsmanship" alt="Craftsmanship" class="img-fluid rounded">
+                    <img src="https://images.unsplash.com/photo-1653971858653-f11f062bca5b?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Craftsmanship" class="img-fluid rounded">
                 </div>
             </div>
         </div>

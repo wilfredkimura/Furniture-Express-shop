@@ -10,6 +10,7 @@
    use App\Http\Controllers\ProductController;
    use Illuminate\Support\Facades\Auth;
    use Illuminate\Support\Facades\Route;
+   use App\Http\Controllers\HomeController;
 
    Route::get('/', function () {
        $products = App\Models\Product::inRandomOrder()->take(9)->get();
@@ -71,3 +72,7 @@ Route::post('/checkout', [CheckoutController::class, 'process'])->name('checkout
 
 Route::get('/home', 'HomeController@index');
 Route::get('/blog/{id}', 'BlogController@show')->name('blog.show');
+
+
+Route::get('/home', 'HomeController@index');
+Route::get('/home', [HomeController::class, 'index'])->name('home');
