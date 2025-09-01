@@ -70,9 +70,9 @@
 
 Route::post('/checkout', [CheckoutController::class, 'process'])->name('checkout.process');
 
-Route::get('/home', 'HomeController@index');
-Route::get('/blog/{id}', 'BlogController@show')->name('blog.show');
-
 
 Route::get('/home', 'HomeController@index');
 Route::get('/home', [HomeController::class, 'index'])->name('home');
+
+Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::get('/blog/{id}', [App\Http\Controllers\BlogController::class, 'show'])->name('blog.show');

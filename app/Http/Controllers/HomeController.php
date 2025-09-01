@@ -2,27 +2,25 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-use App\Models\Product;
 use App\Models\Blog;
+use App\Models\Product;
+use Illuminate\Http\Request;
 
 class HomeController extends Controller
 {
-    public function __construct()
-    {
-        $this->middleware('auth')->except('guestHome');
-    }
-
     public function index()
     {
-         $blogs = Blog::latest()->take(3)->get();
-        
-        return view('home');
-    }
+        // Fetch the 3 latest published blog posts
+        $latestBlogs = Blog::where('published_at', '<=', now())
+                          ->orderBy('published_at', 'desc')
+                          ->take(3)
+                          ->get();
 
-    public function guestHome()
-    {
-        $products = Product::inRandomOrder()->take(3)->get(); // Fetch 3 random products
-        return view('welcome', compact('products'));
+        // Fetch 9 featured products
+        $products = Product::orderBy('created_at', 'desc')
+                          ->take(9)
+                          ->get();
+
+        return view('welcome', compact('latestBlogs', 'products'));
     }
 }

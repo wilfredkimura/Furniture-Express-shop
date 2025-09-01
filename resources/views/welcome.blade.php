@@ -84,6 +84,24 @@
         </div>
     </section>
 
+    <!-- Latest Blog Posts Section -->
+        <section class="my-5">
+            <h2 class="text-center mb-4" style="color: #8B4513;">Latest Blog Posts</h2>
+            <div class="row">
+                @foreach ($latestBlogs as $blog)
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100" style="border-color: #D2B48C;">
+                            <div class="card-body">
+                                <h5 class="card-title" style="color: #8B4513;">{{ $blog->title }}</h5>
+                                <p class="card-text">{{ Str::limit($blog->excerpt, 100) }}</p>
+                                <a href="{{ route('blog.show', $blog->id) }}" class="btn btn-primary" style="background-color: #8B4513; border-color: #8B4513;">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </section>
+
     
 
 
