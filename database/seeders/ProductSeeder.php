@@ -1,59 +1,37 @@
 <?php
 
-namespace Database\Seeders;
+   namespace Database\Seeders;
 
-use Illuminate\Database\Seeder;
-use App\Models\Product;
+   use App\Models\Product;
+   use Illuminate\Database\Seeder;
 
-class ProductSeeder extends Seeder
-{
-    public function run(): void
-    {
-        $products = [
-            [
-                'name' => 'Modern Leather Sofa',
-                'description' => 'A sleek, brown leather sofa with minimalist design, perfect for contemporary living rooms.',
-                'price' => 599.99,
-                'image' => 'images/sofa.jpg',
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-            [
-                'name' => 'Oak Dining Table',
-                'description' => 'A sturdy oak dining table with a warm finish, ideal for family gatherings.',
-                'price' => 799.99,
-                'image' => 'images/dining_table.jpg',
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-            [
-                'name' => 'Luxury King Bed',
-                'description' => 'A luxurious king-sized bed with upholstered headboard in earthy tones.',
-                'price' => 1299.99,
-                'image' => 'images/bed.jpg',
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-            [
-                'name' => 'Minimalist Coffee Table',
-                'description' => 'A compact coffee table with clean lines and a walnut finish.',
-                'price' => 249.99,
-                'image' => 'images/coffee_table.jpg',
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-            [
-                'name' => 'Ergonomic Office Chair',
-                'description' => 'Comfortable chair with adjustable features, designed for long work hours.',
-                'price' => 349.99,
-                'image' => 'images/office_chair.jpg',
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-        ];
+   class ProductSeeder extends Seeder
+   {
+       public function run()
+       {
+           $products = [
+               [
+                   'name' => 'Modern Leather Sofa',
+                   'description' => 'A sleek, modern leather sofa perfect for contemporary living spaces.',
+                   'price' => 999.99,
+                   'image' => 'images/sofa.jpg',
+               ],
+               [
+                   'name' => 'Oak Dining Table',
+                   'description' => 'A sturdy oak dining table with a rustic finish.',
+                   'price' => 499.99,
+                   'image' => 'images/dining_table.jpg',
+               ],
+               [
+                   'name' => 'Velvet Armchair',
+                   'description' => 'A luxurious velvet armchair for ultimate comfort.',
+                   'price' => 299.99,
+                   'image' => 'images/armchair.jpg',
+               ],
+           ];
 
-        foreach ($products as $product) {
-            Product::create($product);
-        }
-    }
-}
+           foreach ($products as $product) {
+               Product::create($product);
+           }
+       }
+   }

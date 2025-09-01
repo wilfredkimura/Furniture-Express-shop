@@ -26,15 +26,32 @@
                     @if (Route::has('login'))
                         @auth
                             <li class="nav-item"><a href="{{ url('/home') }}" class="nav-link">Home</a></li>
+                            <li class="nav-item"><a href="{{ route('blog.index') }}" class="nav-link">Blog</a></li>
                             <li class="nav-item"><a href="{{ route('products.index') }}" class="nav-link">Products</a></li>
                             <li class="nav-item">
                                 <a href="{{ route('cart.index') }}" class="nav-link">
                                     Cart <span id="cart-count" class="badge"></span>
                                 </a>
                             </li>
-                            @if(auth()->user()->is_admin)
-                                <li class="nav-item"><a href="{{ route('admin.products.index') }}" class="nav-link">Admin</a></li>
-                            @endif
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle {{ request()->is('admin*') ? 'active' : '' }}" href="#" id="adminDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Admin
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="adminDropdown">
+                                    @if(auth()->user()->is_admin)
+                                        <li><a class="dropdown-item" href="{{ route('admin.products.index') }}">Product Management</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('admin.blogs.index') }}">Blog Management</a></li>
+                                        <li><a class="dropdown-item" href="{{ route('admin.newsletters.index') }}">Newsletter Management</a></li>
+                                    @endif
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <form action="{{ route('logout') }}" method="POST">
+                                            @csrf
+                                            <button type="submit" class="dropdown-item">Logout</button>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
                             <li class="nav-item">
                                 <form method="POST" action="{{ route('logout') }}">
                                     @csrf

@@ -61,34 +61,34 @@ body {
 
 /* Toast Notifications */
 .toast-container {
-    z-index: 1055; /* Ensure toasts appear above other elements */
+    z-index: 1055;
 }
 
 .toast {
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     background-color: #fff;
-    opacity: 1; /* Ensure visibility */
+    opacity: 1;
     min-width: 250px;
 }
 
 .toast-body.bg-success {
-    background-color: #d2b48c; /* Tan for success */
+    background-color: #d2b48c;
     color: #3c2f2f;
 }
 
 .toast-body.bg-danger {
-    background-color: #a52a2a; /* Dark Red for error */
+    background-color: #a52a2a;
     color: #f5f5dc;
 }
 
 .btn-close-white {
-    filter: invert(1); /* White close button for contrast */
+    filter: invert(1);
 }
 
 /* Hero Section */
 .hero {
-    background-color: #d2b48c; /* Tan */
+    background-color: #d2b48c;
     color: #3c2f2f;
 }
 
@@ -105,7 +105,7 @@ body {
 
 /* Buttons */
 .btn-primary {
-    background-color: #8b4513; /* Saddle Brown */
+    background-color: #8b4513;
     border-color: #8b4513;
     color: #f5f5dc;
     font-weight: 400;
@@ -115,7 +115,7 @@ body {
 
 .btn-primary:hover,
 .btn-primary:focus {
-    background-color: #6b3a0f; /* Darker Brown */
+    background-color: #6b3a0f;
     border-color: #6b3a0f;
 }
 
@@ -131,7 +131,7 @@ body {
 }
 
 .btn-danger {
-    background-color: #a52a2a; /* Dark Red for contrast */
+    background-color: #a52a2a;
     border-color: #a52a2a;
 }
 
@@ -139,6 +139,18 @@ body {
 .btn-danger:focus {
     background-color: #7b1f1f;
     border-color: #7b1f1f;
+}
+
+.btn-success {
+    background-color: #d2b48c;
+    border-color: #d2b48c;
+    color: #3c2f2f;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: #b89778;
+    border-color: #b89778;
 }
 
 /* Cards */
@@ -180,47 +192,58 @@ body {
 .featured-products,
 .about,
 .newsletter,
-.blog {
+.blog,
+.admin-blogs,
+.admin-products {
     background-color: #faf7f2;
-    padding: 3rem 0; /* Reduced padding for busier layout */
+    padding: 3rem 0;
 }
 
 /* Blog Section */
-.blog .card {
+.blog .card,
+.admin-blogs .card,
+.admin-products .card {
     margin-bottom: 1.5rem;
 }
 
-.blog .card-title {
+.blog .card-title,
+.admin-blogs .card-title,
+.admin-products .card-title {
     font-size: 1.1rem;
     font-weight: 500;
 }
 
-.blog .card-text {
+.blog .card-text,
+.admin-blogs .card-text,
+.admin-products .card-text {
     font-size: 0.85rem;
     color: #3c2f2f;
-    min-height: 60px; /* Ensure consistent excerpt height */
+    min-height: 60px;
 }
 
-.blog .btn {
+.blog .btn,
+.admin-blogs .btn,
+.admin-products .btn {
     font-size: 0.9rem;
     padding: 0.5rem 1rem;
+}
+
+/* Blog Content */
+.blog-content {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #3c2f2f;
 }
 
 /* Adjust spacing for busier layout */
 .featured-products .row,
 .blog .row {
-    margin-bottom: -1rem; /* Tighten spacing between cards */
+    margin-bottom: -1rem;
 }
 
 .featured-products .col-md-4,
 .blog .col-md-4 {
     padding-bottom: 1rem;
-}
-
-h2 {
-    font-weight: 400;
-    color: #3c2f2f;
-    margin-bottom: 2rem;
 }
 
 /* Newsletter */
@@ -272,7 +295,7 @@ h2 {
 
 /* Footer */
 .footer {
-    background-color: #3c2f2f; /* Dark Brown */
+    background-color: #3c2f2f;
     color: #f5f5dc;
     font-size: 0.9rem;
 }
@@ -319,12 +342,20 @@ h2 {
         padding-bottom: 0.75rem;
     }
 
-    .blog .card-title {
+    .blog .card-title,
+    .admin-blogs .card-title,
+    .admin-products .card-title {
         font-size: 1rem;
     }
 
-    .blog .card-text {
+    .blog .card-text,
+    .admin-blogs .card-text,
+    .admin-products .card-text {
         font-size: 0.8rem;
         min-height: 48px;
+    }
+
+    .blog-content {
+        font-size: 0.9rem;
     }
 }
