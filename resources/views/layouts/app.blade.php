@@ -41,7 +41,6 @@
                                     @if(auth()->user()->is_admin)
                                         <li><a class="dropdown-item" href="{{ route('admin.products.index') }}">Product Management</a></li>
                                         <li><a class="dropdown-item" href="{{ route('admin.blogs.index') }}">Blog Management</a></li>
-                                        <li><a class="dropdown-item" href="{{ route('admin.newsletters.index') }}">Newsletter Management</a></li>
                                     @endif
                                     <li><hr class="dropdown-divider"></li>
                                     <li>
