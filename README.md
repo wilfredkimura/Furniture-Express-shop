@@ -90,7 +90,9 @@ The application uses the following open-source libraries:
 -   Laravel (https://laravel.com/)
 -   Bootstrap (https://getbootstrap.com/)
 -   Font Awesome (https://fontawesome.com/)
+
 Contributor emails:
-- Kimura Mutahi - kimuramutahi@protonmail.com
-- Lorna Arwa - lornaarwa@gmail.com
-- Anna Muoki - muokianna10@gmail.com
+
+-   Kimura Mutahi - kimuramutahi@protonmail.com
+-   Lorna Arwa - lornaarwa@gmail.com
+-   Anna Muoki - muokianna10@gmail.com
