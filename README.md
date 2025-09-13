@@ -96,3 +96,4 @@ Contributor emails:
 -   Kimura Mutahi - kimuramutahi@protonmail.com
 -   Lorna Arwa - lornaarwa@gmail.com
 -   Anna Muoki - muokianna10@gmail.com
+-   Terry Mwikali
